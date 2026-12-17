@@ -102,6 +102,9 @@ mod schedule_test;
 mod sponsor_test;
 
 #[cfg(test)]
+mod ttl_test;
+
+#[cfg(test)]
 mod withdraw_many_test;
 
 pub use governance::{GovernanceAction, Proposal};
